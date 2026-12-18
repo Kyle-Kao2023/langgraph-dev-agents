@@ -1,4 +1,4 @@
-# Multi-agent development kit
+# LangGraph Dev Agents
 
 A LangGraph experiment in turning a written task into a proposed code change and checking it against a project specification. The trading example uses synthetic data so the evaluation step can be inspected without exchange credentials.
 
